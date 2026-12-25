@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build outputs
+backend/target/
+frontend/dist/
+frontend/node_modules/
+node_modules/
+dist/
+
+# Logs & OS & Backups & Large Binary PDFs
+backups/
+docs/archive_reference/*.pdf
+*.pdf
+*.log
+.DS_Store
+Thumbs.db

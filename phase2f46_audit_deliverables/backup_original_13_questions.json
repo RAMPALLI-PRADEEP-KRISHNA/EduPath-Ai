@@ -1,0 +1,93 @@
+{
+  "UNI-PER-01" : {
+    "id" : 168,
+    "questionIdCode" : "UNI-PER-01",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to work through the equipment methodically yourself u2014 checking each component in order, testing connections, trying fixes one at a time until something works.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd rather step back and think about what might be causing this pattern in the first place u2014 considering a few different explanations before deciding which one seems most likely.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd want to talk to the people who use the equipment most often, to understand exactly when and how the problem tends to show up, before figuring out what's really going on.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd want to just dive in and start trying different fixes right away, getting whoever's around to help test things out quickly.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-02" : {
+    "id" : 169,
+    "questionIdCode" : "UNI-PER-02",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to set up one clear, consistent template that everyone follows exactly, so every piece looks and reads the same way no matter who makes it.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd rather experiment with a genuinely different look and voice for the material u2014 trying out a few directions until one actually feels right, checking with a few people what resonates.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd want to make sure every version follows the same accurate format u2014 consistent headers, correct information, uniform structure across every single piece.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd rather treat it as an open question u2014 maybe a completely different format altogether u2014 exploring a few real alternatives instead of just tweaking what already exists.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-03" : {
+    "id" : 170,
+    "questionIdCode" : "UNI-PER-03",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to figure out exactly what's blocking progress right now, then line up the specific people, tools, or next steps needed to get things moving again.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to set up a simple way for the team to actually communicate and coordinate with each other u2014 like a shared way to post updates or divide next steps u2014 so working together doesn't depend on someone chasing people down individually.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd want to teach the teammates who are stuck exactly how to approach their part of the work, walking them through it step by step until they can handle it confidently on their own.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd rather get in front of the team and rally everyone around why this project actually matters, getting people re-energized to push forward together.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-04" : {
+    "id" : 171,
+    "questionIdCode" : "UNI-PER-04",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to physically check the room during a session when it happens u2014 vents, wiring, nearby equipment u2014 to narrow down where it's actually coming from.\"}, {\"optionIndex\": 1, \"optionText\": \"You're more drawn to turning this into something fun u2014 a short video or a creative write-up exploring the mystery, getting other students curious about it too.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd want to log exactly when it's been reported u2014 which days, times, class sizes, weather u2014 building a careful record before drawing any conclusions.\"}, {\"optionIndex\": 3, \"optionText\": \"You're drawn to imagining a few wildly different, entertaining explanations for what's causing it, and pitching the best one as a mini campus legend worth spreading.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-05" : {
+    "id" : 172,
+    "questionIdCode" : "UNI-PER-05",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to set up a clear sign-up and tool-checkout system, so everyone knows what's available and when, and nothing goes missing without record.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to physically reorganize the tools and materials yourself u2014 testing different layouts until things are easy to find and grab mid-session.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd want to actually run a session using a different approach yourself u2014 trying it out hands-on to see whether it genuinely runs more smoothly before suggesting it to everyone else.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd want to write up a clear step-by-step process that everyone follows in the same order, so results stay consistent no matter who's running the session.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-06" : {
+    "id" : 173,
+    "questionIdCode" : "UNI-PER-06",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to sit down and re-explain the concept yourself, trying different examples and analogies until it actually clicks for people.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to look through the kinds of mistakes students keep making on this topic, to pinpoint exactly which part of it is causing the confusion.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd want to set up a structure where students explain the topic to each other in small groups, since talking it through with peers often works better than another lecture.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd rather dig into why this particular topic tends to be hard in general u2014 comparing how different sources or courses explain it u2014 to understand what's genuinely tricky about it.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-07" : {
+    "id" : 174,
+    "questionIdCode" : "UNI-PER-07",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to shape the overall idea and story behind it u2014 what it's really about, what makes it feel different from anything else on campus.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to get out there and recruit people to actually be part of it u2014 building a team and getting others genuinely excited to help make it happen.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd rather focus on lining up what's actually needed to make it happen u2014 funding, permissions, partnerships, the practical pieces that let the idea move forward.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd rather focus on what it actually feels like to experience it firsthand u2014 designing the specific moments, format, or interactions people will have with it.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-08" : {
+    "id" : 175,
+    "questionIdCode" : "UNI-PER-08",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to design a clear, simple format for how information should be entered from now on, so this kind of mismatch stops happening going forward.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to go through the records and map out exactly where the inconsistencies cluster u2014 certain years, certain categories, certain types of entries u2014 before deciding what to do about it.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd rather go through the records methodically, organizing everything into a clear, consistent structure and verifying every entry against its original source until the whole set is reliably accurate.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd rather trace back how this actually started u2014 what changed in the process, or where the handoff between people broke down u2014 to understand the real root cause.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-09" : {
+    "id" : 176,
+    "questionIdCode" : "UNI-PER-09",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to step back and rework the plan u2014 figuring out what can be cut, reordered, or fast-tracked, and getting everyone aligned on the new timeline.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to get hands-on with the specific part that's stuck, testing different fixes yourself until it actually works.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd rather just start building the remaining pieces yourself, working through them one at a time until the physical work is caught up.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd want to bring in more people or reassign who's doing what, so there's simply more hands moving the project forward.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-10" : {
+    "id" : 177,
+    "questionIdCode" : "UNI-PER-10",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to rethink the whole concept of the event u2014 what it's actually about and why someone would want to be there in the first place.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to talk directly with students who don't usually come, to understand specifically what's kept them away, and adjust what the event actually offers based on that.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd rather redesign the actual experience of being there u2014 the space, the flow, the small details that shape how it feels to walk through it.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd rather reach out personally to specific clubs or student groups, building a relationship with them so they feel genuinely invited and involved, not just informed.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-11" : {
+    "id" : 178,
+    "questionIdCode" : "UNI-PER-11",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to gather more specific evidence about the finding first u2014 testing it further, checking whether it holds up before drawing any real conclusions.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to put together a clear proposal for what should happen next, and pitch it to whoever would need to approve or support pursuing it.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd rather explore what else this finding might connect to or explain, asking bigger questions about what it could actually mean beyond this one project.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd rather just start moving on it directly u2014 pulling the team together to actually pursue it now, rather than waiting on approval first.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-PER-12" : {
+    "id" : 179,
+    "questionIdCode" : "UNI-PER-12",
+    "category" : "PERSONALITY_RIASEC",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"You'd want to personally follow up with students whose requests seem to have fallen through the cracks, making sure each one actually gets resolved.\"}, {\"optionIndex\": 1, \"optionText\": \"You'd want to set up a single, clear way for all requests to come in, so nothing gets lost between email, social media, and in-person asks.\"}, {\"optionIndex\": 2, \"optionText\": \"You'd rather build a simple way to track every request's status, so it's always clear what's been handled and what's still waiting.\"}, {\"optionIndex\": 3, \"optionText\": \"You'd rather work directly with the people handling requests, helping them get better at actually listening to and addressing what each student specifically needs.\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  },
+  "UNI-MR-01" : {
+    "id" : 211,
+    "questionIdCode" : "UNI-MR-01",
+    "category" : "MENTAL_READINESS",
+    "optionsJson" : "[{\"optionIndex\": 0, \"optionText\": \"\"I have a specific career path in mind and I'm here to find roles that match it.\"\", \"mappingRaw\": \"HIGH_CLARITY_SPECIFIC\"}, {\"optionIndex\": 1, \"optionText\": \"\"I've narrowed it down to a couple of distinct fields and I'm actively comparing them.\"\", \"mappingRaw\": \"MODERATE_CLARITY_NARROWED\"}, {\"optionIndex\": 2, \"optionText\": \"\"I have a broad sense of my interests, but I'm exploring all open opportunities.\"\", \"mappingRaw\": \"BROAD_CLARITY_EXPLORATORY\"}, {\"optionIndex\": 3, \"optionText\": \"\"I'm keeping my options completely open and seeing what catches my attention.\"\", \"mappingRaw\": \"LOW_CLARITY_OPEN\"}]",
+    "updatedAt" : "2026-10-31 22:15:27"
+  }
+}

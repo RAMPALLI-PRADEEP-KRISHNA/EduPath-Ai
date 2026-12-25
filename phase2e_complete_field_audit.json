@@ -1,0 +1,1545 @@
+{
+  "auditStatus": "SOURCE FIDELITY = FAIL \u2014 DIFFERENCES FOUND",
+  "totalQuestions": 63,
+  "questionResults": [
+    {
+      "questionId": "UNI-APT-01",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-02",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-03",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-04",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-05",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-06",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-07",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-08",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-09",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-10",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-11",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": []
+    },
+    {
+      "questionId": "UNI-APT-12",
+      "sourceFile": "APTITUDE_V2_FINAL (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "MATCH",
+        "skill": "MATCH",
+        "explanation": "MATCH",
+        "distractorReasoning": "MATCH",
+        "cognitiveSkill": "MATCH",
+        "designRationale": "MISMATCH",
+        "correctAnswer": "MATCH",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "designRationale mismatch: JSON=[unchanged \u2014 preserved exactly as approved.] SRC=[unchanged \u2014 preserved exactly as approved]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-01",
+      "sourceFile": "PER_01_04 (2).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 R 0.75, C 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 I 0.75, A 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 I 0.70, S 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 R 0.70, E 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-02",
+      "sourceFile": "PER_01_04 (2).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 C 0.75, E 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 A 0.75, S 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 C 0.80, R 0.20]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 A 0.70, I 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-03",
+      "sourceFile": "PER_01_04 (2).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 E 0.75, C 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 S 0.75, C 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 S 0.75, I 0.25]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 E 0.70, A 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-04",
+      "sourceFile": "PER_01_04 (2).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 I 0.70, R 0.30]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 A 0.75, S 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 I 0.70, C 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 A 0.75, E 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-05",
+      "sourceFile": "PER_05_08 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 C 0.75, E 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 R 0.75, I 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 R 0.70, E 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 C 0.75, S 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-06",
+      "sourceFile": "PER_05_08 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 S 0.75, A 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 I 0.75, C 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 S 0.70, E 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 I 0.70, A 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-07",
+      "sourceFile": "PER_05_08 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 A 0.75, I 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 E 0.75, S 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 E 0.70, C 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 A 0.70, S 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-08",
+      "sourceFile": "PER_05_08 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 C 0.75, A 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 I 0.75, E 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 C 0.75, R 0.25]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 I 0.70, S 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-09",
+      "sourceFile": "PER_09_12.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 E 0.75, C 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 R 0.75, I 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 R 0.70, C 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 E 0.75, S 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-10",
+      "sourceFile": "PER_09_12.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 A 0.75, I 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 S 0.75, I 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 A 0.70, R 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 S 0.70, E 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-11",
+      "sourceFile": "PER_09_12.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 I 0.75, C 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 E 0.75, A 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 I 0.70, A 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 E 0.75, S 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-PER-12",
+      "sourceFile": "PER_09_12.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 S 0.75, E 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 C 0.75, R 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 C 0.70, I 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 S 0.70, A 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-01",
+      "sourceFile": "STU_01_03.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Structured 0.75, Planned 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Flexible 0.75, Adaptive Response 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Structured 0.70, Deep Exploration 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Flexible 0.75, Independent 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-02",
+      "sourceFile": "STU_01_03.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Application 0.75, Independent 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Theory 0.75, Deep Exploration 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Application 0.70, Independent 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Theory 0.70, Structured 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-03",
+      "sourceFile": "STU_01_03.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Collaborative 0.75, Deep Exploration 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Independent 0.75, Flexible 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Collaborative 0.70, Efficient Completion 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Independent 0.70, Deep Exploration 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-04",
+      "sourceFile": "STU_04_06 (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Efficient Completion 0.75, Structured 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Deep Exploration 0.75, Independent 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Efficient Completion 0.70, Planned 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Deep Exploration 0.75, Theory 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-05",
+      "sourceFile": "STU_04_06 (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Adaptive Response 0.75, Flexible 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Planned 0.75, Structured 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Adaptive Response 0.70, Efficient Completion 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Planned 0.70, Deep Exploration 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-06",
+      "sourceFile": "STU_04_06 (3).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Structured 0.75, Planned 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Flexible 0.75, Adaptive Response 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Flexible 0.70, Independent 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Structured 0.70, Deep Exploration 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-07",
+      "sourceFile": "STU_07_09 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Independent 0.75, Deep Exploration 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Collaborative 0.75, Theory 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Independent 0.70, Theory 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Collaborative 0.70, Deep Exploration 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-08",
+      "sourceFile": "STU_07_09 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Application 0.75, Independent 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Theory 0.75, Deep Exploration 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Application 0.70, Planned 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Theory 0.70, Structured 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-STU-09",
+      "sourceFile": "STU_07_09 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Application 0.75, Efficient Completion 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Theory 0.75, Deep Exploration 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Collaborative 0.75, Adaptive Response 0.25]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Structured 0.75, Planned 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-01",
+      "sourceFile": "UNI_INT_Stage1_Revised (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[technology & computing 0.75 , data & analytics 0.25 - signal measured interest in understanding and reshaping the internal structure of a system. - why it's attractive appeals to the satisfaction of seeing how parts connect and making something work better as a whole \u2014 a natural pull independent of any technical background] SRC=[technology & computing 0.75 , data & analytics 0.25]",
+        "Option 1 mapping mismatch: JSON=[data & analytics 0.75 , technology & computing 0.25 - signal measured interest in finding patterns across information gathered over time, as a way of understanding a problem before acting on it. - why it's attractive appeals to the enjoyment of noticing trends and building a clearer picture from scattered evidence] SRC=[data & analytics 0.75 , technology & computing 0.25]",
+        "Option 2 mapping mismatch: JSON=[social & human services 0.70 , communication & media 0.30 - signal measured interest in understanding people's direct experience and using it to guide a solution. - why it's attractive appeals to genuine curiosity about people's frustrations and the satisfaction of designing around real human needs] SRC=[social & human services 0.70 , communication & media 0.30]",
+        "Option 3 mapping mismatch: JSON=[business & entrepreneurship 0.70 , practical, skilled & applied work 0.30 - signal measured interest in resourceful, low-stakes experimentation \u2014 testing an idea quickly rather than planning it fully in advance. - why it's attractive appeals to the enjoyment of trying something out in practice and learning from a small, real test] SRC=[business & entrepreneurship 0.70 , practical, skilled & applied work 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-02",
+      "sourceFile": "UNI_INT_Stage1_Revised (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[engineering & applied technology 0.80 , technology & computing 0.20 - signal measured interest in understanding and improving the underlying design logic of a physical/applied system. - why it's attractive appeals to the enjoyment of figuring out why something works the way it does and reimagining it] SRC=[engineering & applied technology 0.80 , technology & computing 0.20]",
+        "Option 1 mapping mismatch: JSON=[practical, skilled & applied work 0.80 , engineering & applied technology 0.20 - signal measured interest in learning and solving problems through direct physical interaction with real components. - why it's attractive appeals to the enjoyment of hands-on discovery and the satisfaction of working something out by doing it, not just reasoning about it on paper] SRC=[practical, skilled & applied work 0.80 , engineering & applied technology 0.20]",
+        "Option 2 mapping mismatch: JSON=[data & analytics 0.65 , science & research 0.35 - signal measured interest in observing something over time and gradually building understanding from accumulated evidence. - why it's attractive appeals to the quiet satisfaction of noticing patterns emerge over time rather than solving something all at once] SRC=[data & analytics 0.65 , science & research 0.35]",
+        "Option 3 mapping mismatch: JSON=[finance & economics 0.70 , business & entrepreneurship 0.30 - signal measured interest in weighing tradeoffs and resource decisions to judge whether an effort is worthwhile. - why it's attractive appeals to the satisfaction of thinking clearly about value and deciding what's genuinely worth continuing] SRC=[finance & economics 0.70 , business & entrepreneurship 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-03",
+      "sourceFile": "UNI_INT_Stage1_Revised (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[science & research 0.80 , data & analytics 0.20 - signal measured interest in closely comparing conditions to understand an unexplained difference. - why it's attractive appeals to plain curiosity about why something is happening, without needing to frame it as formal investigation] SRC=[science & research 0.80 , data & analytics 0.20]",
+        "Option 1 mapping mismatch: JSON=[technology & computing 0.70 , data & analytics 0.30 - signal measured interest in building a system or tool that makes ongoing observation possible. - why it's attractive appeals to the satisfaction of creating something that keeps working and generating information on its own] SRC=[technology & computing 0.70 , data & analytics 0.30]",
+        "Option 2 mapping mismatch: JSON=[practical, skilled & applied work 0.80 , science & research 0.20 - signal measured interest in directly implementing and testing physical changes to see what works. - why it's attractive appeals to the satisfaction of working with your hands and learning through direct, physical trial] SRC=[practical, skilled & applied work 0.80 , science & research 0.20]",
+        "Option 3 mapping mismatch: JSON=[communication & media 0.80 , social & human services 0.20 - signal measured interest in shaping findings into something clear and useful for others. - why it's attractive appeals to the satisfaction of making something understandable and helping it reach people beyond the immediate group] SRC=[communication & media 0.80 , social & human services 0.20]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-04",
+      "sourceFile": "UNI_INT_Stage1_Revised (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[health & life sciences 0.80 , science & research 0.20 - signal measured curiosity about how the body responds and adapts to physical activity \u2014 a biological/physiological process \u2014 as a possible explanation for a real behavioral pattern. - why it's attractive appeals to genuine curiosity about cause-and-effect in how bodies react to exertion, without needing any prior knowledge or personal fitness background to find it interesting] SRC=[health & life sciences 0.80 , science & research 0.20]",
+        "Option 1 mapping mismatch: JSON=[technology & computing 0.75 , data & analytics 0.25 - signal measured interest in building a tool that removes friction from a coordination problem. - why it's attractive appeals to the satisfaction of building something that makes a messy process simple for other people to use] SRC=[technology & computing 0.75 , data & analytics 0.25]",
+        "Option 3 mapping mismatch: JSON=[business & entrepreneurship 0.70 , communication & media 0.30 - signal measured interest in designing incentive structures and systems that sustain participation over time. - why it's attractive appeals to the satisfaction of figuring out a structure that works and seeing people actually stick with it] SRC=[business & entrepreneurship 0.70 , communication & media 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-05",
+      "sourceFile": "UNI_INT_Stage2 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[technology & computing 0.70 , data & analytics 0.30 - signal measured interest in building a coordination tool that organizes scattered information. - why it's attractive appeals to the satisfaction of turning something messy and hard to track into something simple to use] SRC=[technology & computing 0.70 , data & analytics 0.30]",
+        "Option 1 mapping mismatch: JSON=[business & entrepreneurship 0.70 , communication & media 0.30 - signal measured interest in shaping a rough idea into something that actually works and lasts, and getting people to adopt it. - why it's attractive appeals to the satisfaction of turning an idea into something real that keeps functioning after the initial excitement fades] SRC=[business & entrepreneurship 0.70 , communication & media 0.30]",
+        "Option 2 mapping mismatch: JSON=[social & human services 0.80 , communication & media 0.20 - signal measured interest in understanding people's hesitations and designing around them. - why it's attractive appeals to genuine curiosity about why people feel the way they do, and using that understanding to help] SRC=[social & human services 0.80 , communication & media 0.20]",
+        "Option 3 mapping mismatch: JSON=[practical, skilled & applied work 0.80 , business & entrepreneurship 0.20 - signal measured interest in the direct, hands-on operational side of making something function in the real world. - why it's attractive appeals to the satisfaction of physically organizing something and seeing it run smoothly day to day] SRC=[practical, skilled & applied work 0.80 , business & entrepreneurship 0.20]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-06",
+      "sourceFile": "UNI_INT_Stage2 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[finance & economics 0.75 , data & analytics 0.25 - signal measured interest in weighing competing uses of a limited resource, informed by how similar choices played out before. - why it's attractive appeals to the satisfaction of making a well-reasoned call between genuinely competing options] SRC=[finance & economics 0.75 , data & analytics 0.25]",
+        "Option 1 mapping mismatch: JSON=[business & entrepreneurship 0.75 , finance & economics 0.25 - signal measured interest in expanding available resources rather than just allocating what already exists. - why it's attractive appeals to the satisfaction of finding an opportunity that wasn't obviously there before] SRC=[business & entrepreneurship 0.75 , finance & economics 0.25]",
+        "Option 3 mapping mismatch: JSON=[social & human services 0.70 , finance & economics 0.30 - signal measured interest in fairness and access in how a limited resource is distributed. - why it's attractive appeals to the satisfaction of making sure a shared resource genuinely works for everyone, not just most people] SRC=[social & human services 0.70 , finance & economics 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-07",
+      "sourceFile": "UNI_INT_Stage2 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[practical, skilled & applied work 0.70 , business & entrepreneurship 0.30 - signal measured interest in the operational execution of a complex, multi-part event. - why it's attractive appeals to the satisfaction of making a lot of moving parts come together without anything falling through] SRC=[practical, skilled & applied work 0.70 , business & entrepreneurship 0.30]",
+        "Option 1 mapping mismatch: JSON=[social & human services 0.80 , communication & media 0.20 - signal measured interest in identifying who is underserved by a shared experience and what would genuinely help them. - why it's attractive appeals to noticing who gets overlooked and wanting to make things work better for them specifically] SRC=[social & human services 0.80 , communication & media 0.20]",
+        "Option 3 mapping mismatch: JSON=[data & analytics 0.75 , science & research 0.25 - signal measured interest in grounding a decision in what's actually happened before, rather than intuition alone. - why it's attractive appeals to the satisfaction of understanding a pattern before acting on it] SRC=[data & analytics 0.75 , science & research 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-08",
+      "sourceFile": "UNI_INT_Stage2 (1).md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[data & analytics 0.75 , technology & computing 0.25 - signal measured interest in locating patterns of disengagement across a program's usage over time. - why it's attractive appeals to the satisfaction of finding exactly where and when a problem actually shows up, rather than guessing] SRC=[data & analytics 0.75 , technology & computing 0.25]",
+        "Option 1 mapping mismatch: JSON=[communication & media 0.75 , creative & design 0.25 - signal measured interest in reshaping how something is framed so people feel comfortable engaging with it. - why it's attractive appeals to the satisfaction of removing an unspoken social obstacle just by changing how something is presented] SRC=[communication & media 0.75 , creative]",
+        "Option 2 mapping mismatch: JSON=[practical, skilled & applied work 0.65 , business & entrepreneurship 0.35 - signal measured interest in redesigning the operational mechanics of a service so it actually fits how people live. - why it's attractive appeals to the satisfaction of removing a purely logistical obstacle that has nothing to do with whether someone wants help] SRC=[practical, skilled & applied work 0.65 , business & entrepreneurship 0.35]",
+        "Option 3 mapping mismatch: JSON=[social & human services 0.75 , health & life sciences 0.25 - signal measured interest in diagnosing a specific personal barrier to accessing support, combined with genuine curiosity about how a basic physical need affects a person's functioning and wellbeing over time. - why it's attractive appeals to the satisfaction of understanding exactly what's blocking one specific person and helping them past it, plus a real curiosity about why consistent nutrition matters for how someone actually functions] SRC=[social & human services 0.75 , health & life sciences 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-09",
+      "sourceFile": "UNI_INT_Stage3.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[data & analytics 0.75 , science & research 0.25 - signal measured interest in checking whether a rule's assumptions match actual usage patterns. - why it's attractive appeals to the satisfaction of grounding a decision in what actually happens, rather than assumption] SRC=[data & analytics 0.75 , science & research 0.25]",
+        "Option 1 mapping mismatch: JSON=[practical, skilled & applied work 0.65 , business & entrepreneurship 0.35 - signal measured interest in finding a workable middle-ground solution within real operational limits. - why it's attractive appeals to the satisfaction of solving a real constraint rather than just picking a side] SRC=[practical, skilled & applied work 0.65 , business & entrepreneurship 0.35]",
+        "Option 2 mapping mismatch: JSON=[communication & media 0.75 , social & human services 0.25 - signal measured interest in making an institutional decision understandable to the people it affects. - why it's attractive appeals to the satisfaction of translating a decision into something people can actually make sense of] SRC=[communication & media 0.75 , social & human services 0.25]",
+        "Option 3 mapping mismatch: JSON=[law, public policy & society 0.75 , social & human services 0.25 - signal measured interest in examining whether an existing rule is fair and consistent across genuinely different circumstances, and what a better one would look like. - why it's attractive appeals to the satisfaction of thinking through what fairness actually requires when people's situations differ] SRC=[law, public policy & society 0.75 , social & human services 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-10",
+      "sourceFile": "UNI_INT_Stage3.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[social & human services 0.70 , communication & media 0.30 - signal measured interest in understanding a pattern through direct, individual accounts rather than aggregated comparison. - why it's attractive appeals to the value of hearing the reasoning behind a decision straight from the people who made it] SRC=[social & human services 0.70 , communication & media 0.30]",
+        "Option 1 mapping mismatch: JSON=[data & analytics 0.75 , science & research 0.25 - signal measured interest in identifying what's structurally different about a case that behaves unlike its peers, and forming an explanation for why. - why it's attractive appeals to the satisfaction of isolating the one variable that actually explains an otherwise puzzling pattern] SRC=[data & analytics 0.75 , science & research 0.25]",
+        "Option 2 mapping mismatch: JSON=[practical, skilled & applied work 0.65 , business & entrepreneurship 0.35 - signal measured interest in identifying concrete, fixable structural obstacles within an existing process. - why it's attractive appeals to the satisfaction of finding something specific and adjustable, rather than something abstract] SRC=[practical, skilled & applied work 0.65 , business & entrepreneurship 0.35]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-11",
+      "sourceFile": "UNI_INT_Stage3.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[practical, skilled & applied work 0.75 , engineering & applied technology 0.25 - signal measured interest in solving a physical problem through direct, hands-on experimentation with real objects and space. - why it's attractive appeals to the satisfaction of trying something physically and immediately seeing whether it actually works] SRC=[practical, skilled & applied work 0.75 , engineering & applied technology 0.25]",
+        "Option 1 mapping mismatch: JSON=[data & analytics 0.75 , science & research 0.25 - signal measured interest in mapping where and when a physical problem actually concentrates. - why it's attractive appeals to the satisfaction of finding the specific point of pressure rather than treating the whole area as equally the problem] SRC=[data & analytics 0.75 , science & research 0.25]",
+        "Option 2 mapping mismatch: JSON=[social & human services 0.70 , communication & media 0.30 - signal measured interest in understanding the specific reasoning behind a common workaround behavior. - why it's attractive appeals to curiosity about why people make the choices they do when a system doesn't quite work for them] SRC=[social & human services 0.70 , communication & media 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-12",
+      "sourceFile": "UNI_INT_Stage3.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[data & analytics 0.75 , science & research 0.25 - signal measured interest in identifying when and how often a system's outputs diverge from reality. - why it's attractive appeals to the satisfaction of pinning down exactly when something goes wrong, not just that it does] SRC=[data & analytics 0.75 , science & research 0.25]",
+        "Option 1 mapping mismatch: JSON=[social & human services 0.70 , communication & media 0.30 - signal measured interest in understanding the real, specific consequences a system's failure has on the people who depend on it. - why it's attractive appeals to curiosity about how an abstract problem plays out in someone's actual day] SRC=[social & human services 0.70 , communication & media 0.30]",
+        "Option 2 mapping mismatch: JSON=[technology & computing 0.75 , engineering & applied technology 0.25 - signal measured interest in understanding how a digital system's components work together and where that chain breaks down. - why it's attractive appeals to the satisfaction of tracing a problem back to its actual source within a connected system] SRC=[technology & computing 0.75 , engineering & applied technology 0.25]",
+        "Option 3 mapping mismatch: JSON=[business & entrepreneurship 0.60 , practical, skilled & applied work 0.40 - signal measured interest in managing a problem's impact pragmatically while a real fix is pending. - why it's attractive appeals to the satisfaction of making an imperfect situation more tolerable right now, not just eventually better] SRC=[business & entrepreneurship 0.60 , practical, skilled & applied work 0.40]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-13",
+      "sourceFile": "UNI_INT_13_14.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[data & analytics 0.55 , social & human services 0.45 - signal measured genuine interest in combining pattern-tracking with direct attention to in-the-moment human behavior, rather than treating either alone as sufficient] SRC=[data & analytics 0.55 , social & human services 0.45]",
+        "Option 2 mapping mismatch: JSON=[practical, skilled & applied work 0.55 , engineering & applied technology 0.45 - signal measured genuine interest in combining direct physical trial-and-error with structural/mechanical reasoning about the same system] SRC=[practical, skilled & applied work 0.55 , engineering & applied technology 0.45]",
+        "Option 3 mapping mismatch: JSON=[business & entrepreneurship 0.75 , finance & economics 0.25 - signal measured interest concentrated in a single resource-tradeoff question, with a light secondary cost-focused element] SRC=[business & entrepreneurship 0.75 , finance & economics 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-INT-14",
+      "sourceFile": "UNI_INT_13_14.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping mismatch: JSON=[data & analytics 0.70 , technology & computing 0.30 - signal measured sustained interest in incremental technical refinement of an existing system, past the point of novelty] SRC=[data & analytics 0.70 , technology & computing 0.30]",
+        "Option 1 mapping mismatch: JSON=[social & human services 0.75 , communication & media 0.25 - signal measured sustained interest in ongoing, individual human follow-up rather than a one-time interaction] SRC=[social & human services 0.75 , communication & media 0.25]",
+        "Option 2 mapping mismatch: JSON=[practical, skilled & applied work 0.70 , business & entrepreneurship 0.30 - signal measured sustained interest in operational upkeep and reliability, rather than the initial building phase] SRC=[practical, skilled & applied work 0.70 , business & entrepreneurship 0.30]",
+        "Option 3 mapping mismatch: JSON=[communication & media 0.70 , creative & design 0.30 - signal measured sustained interest in keeping something's appeal fresh to an audience over repeated cycles, not just launching it once] SRC=[communication & media 0.70 , creative]"
+      ]
+    },
+    {
+      "questionId": "UNI-SIT-04",
+      "sourceFile": "SIT_04_06.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Analytical Decision-Making 0.75, Trade-off & Prioritization 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Practical Action Orientation 0.75, Trade-off & Prioritization 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Practical Action Orientation 0.70, Stakeholder Awareness 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Analytical Decision-Making 0.70, Stakeholder Awareness 0.30]"
+      ]
+    },
+    {
+      "questionId": "UNI-SIT-05",
+      "sourceFile": "SIT_04_06.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Stakeholder Awareness 0.75, Analytical Decision-Making 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Stakeholder Awareness 0.75, Trade-off & Prioritization 0.25]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Trade-off & Prioritization 0.70, Stakeholder Awareness 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Practical Action Orientation 0.75, Trade-off & Prioritization 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-SIT-06",
+      "sourceFile": "SIT_04_06.md",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "Option 0 mapping missing in JSON. SRC=[\u2192 Trade-off & Prioritization 0.75, Practical Action Orientation 0.25]",
+        "Option 1 mapping missing in JSON. SRC=[\u2192 Trade-off & Prioritization 0.70, Practical Action Orientation 0.30]",
+        "Option 2 mapping missing in JSON. SRC=[\u2192 Trade-off & Prioritization 0.70, Stakeholder Awareness 0.30]",
+        "Option 3 mapping missing in JSON. SRC=[\u2192 Trade-off & Prioritization 0.75, Analytical Decision-Making 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-SIT-01",
+      "sourceFile": "C:\\Users\\rampa\\Downloads\\Dowloads-main\\Dowloads-main\\edupath_ai_question_bank_v2.json",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MISMATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "category mismatch: JSON=[sit] SRC=[situational]"
+      ]
+    },
+    {
+      "questionId": "UNI-SIT-02",
+      "sourceFile": "C:\\Users\\rampa\\Downloads\\Dowloads-main\\Dowloads-main\\edupath_ai_question_bank_v2.json",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MISMATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "category mismatch: JSON=[sit] SRC=[situational]"
+      ]
+    },
+    {
+      "questionId": "UNI-SIT-03",
+      "sourceFile": "C:\\Users\\rampa\\Downloads\\Dowloads-main\\Dowloads-main\\edupath_ai_question_bank_v2.json",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MISMATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "NOT APPLICABLE",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "category mismatch: JSON=[sit] SRC=[situational]"
+      ]
+    },
+    {
+      "questionId": "UNI-SIT-07",
+      "sourceFile": "C:\\Users\\rampa\\Downloads\\Dowloads-main\\Dowloads-main\\edupath_ai_question_bank_v2.json",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MISMATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "category mismatch: JSON=[sit] SRC=[situational]",
+        "Option 0 mapping mismatch: JSON=[adaptiveflexibility] SRC=[trade-off & prioritization 0.75, analytical decision-making 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-SIT-08",
+      "sourceFile": "C:\\Users\\rampa\\Downloads\\Dowloads-main\\Dowloads-main\\edupath_ai_question_bank_v2.json",
+      "fields": {
+        "questionText": "MATCH",
+        "category": "MISMATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MATCH",
+        "optionOrder": "MATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "NOT APPLICABLE"
+      },
+      "differences": [
+        "category mismatch: JSON=[sit] SRC=[situational]",
+        "Option 0 mapping mismatch: JSON=[selfdirectedinterest] SRC=[stakeholder awareness 0.75, analytical decision-making 0.25]",
+        "Option 2 mapping mismatch: JSON=[relationshiporiented] SRC=[analytical decision-making 0.75, stakeholder awareness 0.25]"
+      ]
+    },
+    {
+      "questionId": "UNI-MR-01",
+      "sourceFile": "MR_01_04.md",
+      "fields": {
+        "questionText": "MISMATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MISMATCH",
+        "optionOrder": "MISMATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "MATCH"
+      },
+      "differences": [
+        "questionText mismatch: JSON=[you are attending a large university career fair. when asked by a recruiter what direction you are leaning toward, how do you most naturally respond] SRC=[you're at your university's career fair. a recruiter at a booth asks what specific field or role you're aiming for, so they can point you to the most relevant table or contact]",
+        "Option 0 text mismatch: JSON=[i have a specific career path in mind and i'm here to find roles that match it] SRC=[you name one specific field or role you've been focused on for a while and ask directly about opportunities there]",
+        "Option 0 mapping mismatch: JSON=[highclarityspecific] SRC=[high directional clarity (defined target]",
+        "Option 1 text mismatch: JSON=[i've narrowed it down to a couple of distinct fields and i'm actively comparing them] SRC=[you mention two or three fields you're actively comparing and ask what a path in each might look like at this company]",
+        "Option 1 mapping mismatch: JSON=[moderateclaritynarrowed] SRC=[comparative clarity (actively narrowing between concrete options]",
+        "Option 2 text mismatch: JSON=[i have a broad sense of my interests, but i'm exploring all open opportunities] SRC=[you describe the kind of work you enjoy (e.g., \"something analytical\" or \"something hands-on\") rather than naming a specific field, and ask what might fit that]",
+        "Option 2 mapping mismatch: JSON=[broadclarityexploratory] SRC=[trait-level clarity (preferences identified, not yet mapped to a field]",
+        "Option 3 text mismatch: JSON=[i'm keeping my options completely open and seeing what catches my attention] SRC=[you say you're still early in figuring this out and ask what kinds of paths people with your background typically explore]",
+        "Option 3 mapping mismatch: JSON=[lowclarityopen] SRC=[exploratory / open search (early-stage, not yet narrowed]"
+      ]
+    },
+    {
+      "questionId": "UNI-MR-02",
+      "sourceFile": "MR_01_04.md",
+      "fields": {
+        "questionText": "MISMATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MISMATCH",
+        "optionOrder": "MISMATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "MATCH"
+      },
+      "differences": [
+        "questionText mismatch: JSON=[you need to declare an academic track, but you aren't completely certain which one is best for your long-term goals. how do you handle the choice] SRC=[registration opens today for next semester, and as part of your program you need to choose one of two specialized tracks \u2014 each shapes which advanced courses you'll be eligible for later. you know it's possible to switch tracks down the road if one turns out to be the wrong fit, though doing so could add an extra semester or two. neither track's official description covers everything you'd want to know, and advisors say some specifics won't be finalized until after registration closes. there's also a general, unspecialized option connected to your program that keeps both tracks open a bit longer, though it means starting specialized coursework later than classmates who pick now]",
+        "Option 0 text mismatch: JSON=[i commit fully to the most likely track and trust my ability to succeed in it regardless] SRC=[you pick whichever track appeals more to you right now and register for it, treating it as your current starting point rather than a permanent decision]",
+        "Option 0 mapping mismatch: JSON=[fullcommitment] SRC=[high comfort, minimal-deliberation commitment]",
+        "Option 1 text mismatch: JSON=[i commit to a track but immediately map out backup plans in case i struggle] SRC=[you skim a few course descriptions and ask a current student in each track what it's actually like, then register for whichever one still appeals more, treating it as a good starting point rather than a permanent decision]",
+        "Option 1 mapping mismatch: JSON=[hedgedcommitment] SRC=[high comfort with integrated information-seeking]",
+        "Option 2 text mismatch: JSON=[i choose a track provisionally, knowing i can always change it if it doesn't feel right] SRC=[you register for the general, unspecialized option instead of picking either track, so you're not committing to one direction yet]",
+        "Option 2 mapping mismatch: JSON=[provisionalcommitment] SRC=[lower comfort, commitment-avoidance]",
+        "Option 3 text mismatch: JSON=[i delay the decision as long as possible to avoid choosing the wrong track] SRC=[you pick whichever track seems easier to switch out of later if it doesn't work out, treating that as the deciding factor over which one actually seems like the better fit right now]",
+        "Option 3 mapping mismatch: JSON=[deferredcommitment] SRC=[lower comfort, reversibility-driven commitment]"
+      ]
+    },
+    {
+      "questionId": "UNI-MR-03",
+      "sourceFile": "MR_01_04.md",
+      "fields": {
+        "questionText": "MISMATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MISMATCH",
+        "optionOrder": "MISMATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "MATCH"
+      },
+      "differences": [
+        "questionText mismatch: JSON=[your university announces a new, unfamiliar interdisciplinary program that lightly touches on some of your interests. what is your immediate reaction] SRC=[while registering for classes, your academic advisor mentions a relatively new interdisciplinary program at your university that you'd never heard of before. it combines coursework from two different departments, and only a handful of students have gone through it so far. your advisor gives you the basic description but doesn't have much more detail on hand, and doesn't recommend it one way or the other]",
+        "Option 0 text mismatch: JSON=[i actively dive into the details to see if i should adjust my current academic plans to include it] SRC=[you look up the program's official page right after the meeting and read through its requirements and course list before doing anything else]",
+        "Option 0 mapping mismatch: JSON=[activeexploration] SRC=[direct investigation (self-directed research into official information]",
+        "Option 1 text mismatch: JSON=[i look it over briefly to see if it easily fits into my existing schedule without disrupting things] SRC=[you mention the program to a friend in a related department and see what they think of it, without looking into it further yourself yet]",
+        "Option 1 mapping mismatch: JSON=[opportunisticexploration] SRC=[secondhand inquiry (relies on another person's impression rather than personal investigation]",
+        "Option 2 text mismatch: JSON=[i make a mental note of it, but wait to see if others recommend it before spending time on it] SRC=[you note the program's name in case it becomes relevant later, and continue with the registration plan you already had going in]",
+        "Option 2 mapping mismatch: JSON=[passiveexploration] SRC=[familiar-plan continuation (unfamiliar option noted but not pursued further]",
+        "Option 3 text mismatch: JSON=[i ignore it; i am already committed to my current path and don't want the distraction] SRC=[you ask whether you can sit in on one of the program's classes or attend an info session before forming any opinion about it]",
+        "Option 3 mapping mismatch: JSON=[focusedcontinuation] SRC=[firsthand exploration (seeks direct experiential exposure before forming a view]"
+      ]
+    },
+    {
+      "questionId": "UNI-MR-04",
+      "sourceFile": "MR_01_04.md",
+      "fields": {
+        "questionText": "MISMATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MISMATCH",
+        "optionOrder": "MISMATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "MATCH"
+      },
+      "differences": [
+        "questionText mismatch: JSON=[you have been planning to pursue a specific certification for months, but you recently read a credible article suggesting the industry is shifting away from it. how do you proceed] SRC=[you've built your course plan around eventually pursuing a specific certification you believed was necessary for a role you're targeting. at a department info session, a panel of recent graduates now working in that field explains that the certification isn't as central as it used to be \u2014 a couple of panelists took a different route and it worked out fine, though a couple of others mention it did help them personally. the information is credible but not unanimous]",
+        "Option 0 text mismatch: JSON=[immediately pause my preparation to look for a better alternative certification] SRC=[you go back to your course plan that evening and start mapping out an alternative sequence that no longer assumes you need the certification]",
+        "Option 0 mapping mismatch: JSON=[immediaterevision] SRC=[immediate plan revision]",
+        "Option 1 text mismatch: JSON=[continue preparing, but start building other skills just in case the article is right] SRC=[you reach out to your advisor or another source to see whether the panel's experience reflects a broader trend, before deciding whether to adjust your plan]",
+        "Option 1 mapping mismatch: JSON=[adaptivecontinuation] SRC=[verification-seeking before revising]",
+        "Option 2 text mismatch: JSON=[investigate further to see if the industry shift actually affects my specific career goals] SRC=[you keep your current plan as is for now, but make a note to revisit the certification requirement closer to when you'd need to register for it]",
+        "Option 2 mapping mismatch: JSON=[verificationseeking] SRC=[plan preservation with scheduled reassessment]",
+        "Option 3 text mismatch: JSON=[stick to my original plan and ignore the article, trusting my initial research] SRC=[you decide the original reasoning behind your plan still holds, since some panelists said the certification helped them, and continue exactly as planned]",
+        "Option 3 mapping mismatch: JSON=[resolutecontinuation] SRC=[plan preservation after consideration]"
+      ]
+    },
+    {
+      "questionId": "UNI-EI-01",
+      "sourceFile": "EI_01_04.md",
+      "fields": {
+        "questionText": "MISMATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MISMATCH",
+        "optionOrder": "MISMATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "MATCH"
+      },
+      "differences": [
+        "questionText mismatch: JSON=[you are finalizing your major, and your parents, a trusted professor, and your friends have all suggested different paths for you. how does your final decision usually take shape] SRC=[you're deciding which specialization or major to pursue starting next year. over the past few months you've talked with your parents, a professor you trust, and a couple of close friends about it, and each has offered their own take]",
+        "Option 0 text mismatch: JSON=[i make the final call based strictly on my own goals, viewing their input as secondary] SRC=[you move forward with the direction you'd already been leaning toward based on your own research and experience, keeping the various suggestions in mind but not changing your plan]",
+        "Option 0 mapping mismatch: JSON=[soleownership] SRC=[personally developed preference (independently formed, maintained despite input]",
+        "Option 1 text mismatch: JSON=[i take ownership by finding a path that integrates my goals with the valid perspectives they raised] SRC=[you sit down with your parents specifically to talk it through together, and you land on a direction as a result of that conversation]",
+        "Option 1 mapping mismatch: JSON=[synthesizedownership] SRC=[jointly reached decision (ownership built through shared discussion]",
+        "Option 2 text mismatch: JSON=[i share the decision-making process with them, feeling we are making this choice together] SRC=[you keep turning the different suggestions over along with your own thoughts, without settling on a direction yet]",
+        "Option 2 mapping mismatch: JSON=[sharedownership] SRC=[ownership in progress (still personally working toward a view]",
+        "Option 3 text mismatch: JSON=[i comfortably adopt the path suggested by those i trust most, recognizing they have my best interests in mind] SRC=[you go with the direction your professor suggested, since their reasoning made sense to you once they explained it]",
+        "Option 3 mapping mismatch: JSON=[adoptedownership] SRC=[adopted external direction (accepts another's reasoning as one's own direction]"
+      ]
+    },
+    {
+      "questionId": "UNI-EI-02",
+      "sourceFile": "EI_01_04.md",
+      "fields": {
+        "questionText": "MISMATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MISMATCH",
+        "optionOrder": "MISMATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "MATCH"
+      },
+      "differences": [
+        "questionText mismatch: JSON=[as you reflect on your academic plans, you think about the strong preferences your family and mentors have expressed. how do you process their influence] SRC=[it's the night before course registration closes, and you're alone thinking through which of two directions to choose for next year. your parents have said one option seems more practical; a professor whose class you enjoyed has hinted you'd do well in the other; and a couple of your close friends are also planning to go the direction the professor mentioned. as you sit with the decision on your own, different thoughts about it keep surfacing]",
+        "Option 0 text mismatch: JSON=[i can clearly identify which of my goals come from them and which are purely my own] SRC=[as you weigh the two directions, you keep coming back to the same reasons that first got you interested in this area, well before anyone else weighed in, and those are what feel most solid to you right now]",
+        "Option 0 mapping mismatch: JSON=[explicitawareness] SRC=[persistent personal-reasoning anchor (centers long-held personal reasoning; other input present but not the focal reference point]",
+        "Option 1 text mismatch: JSON=[i notice their influence mostly when it conflicts with what i originally planned] SRC=[as you weigh the two directions, the professor's comment keeps coming to mind, and you find yourself trying to work out whether it's shaping your thinking because it's genuinely relevant to you or just because it came from someone you respect]",
+        "Option 1 mapping mismatch: JSON=[conflicttriggeredawareness] SRC=[active influence interrogation (notices a specific influence and questions its basis or relevance]",
+        "Option 2 text mismatch: JSON=[i view their hopes as deeply intertwined with my own; i don't try to separate them] SRC=[as you weigh the two directions, several of the things people have said start to blend together in your head, and it's hard to tell which parts of your current thinking came from your parents, your professor, or your friends versus which are your own reactions]",
+        "Option 2 mapping mismatch: JSON=[integratedawareness] SRC=[blended, unattributed influence (aware multiple influences are present but unable to separate their individual contributions]",
+        "Option 3 text mismatch: JSON=[i rarely think about their influence; i just assume my choices are naturally aligned with theirs] SRC=[as you weigh the two directions, you notice you keep leaning toward the option your friends are also choosing, and while you're aware that's part of the appeal, you decide it's a reasonable factor to weigh alongside everything else]",
+        "Option 3 mapping mismatch: JSON=[unexaminedawareness] SRC=[recognized and deliberately weighted influence (notices a specific influence and consciously chooses to factor it in as one legitimate consideration]"
+      ]
+    },
+    {
+      "questionId": "UNI-EI-03",
+      "sourceFile": "EI_01_04.md",
+      "fields": {
+        "questionText": "MISMATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MISMATCH",
+        "optionOrder": "MISMATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "MATCH"
+      },
+      "differences": [
+        "questionText mismatch: JSON=[a professor you admire strongly recommends you join a demanding, research-intensive track. how do you respond to this recommendation] SRC=[a professor who has supervised your work for the past year recommends that you pursue a research-intensive track for your final year, based on specific skills they've seen you demonstrate. they lay out clear, specific reasons for the recommendation. you've also been thinking about a track with more applied, hands-on coursework, though you haven't ruled anything out yet]",
+        "Option 0 text mismatch: JSON=[i accept the recommendation only after confirming it aligns perfectly with my existing goals] SRC=[you think it over against what you know about your own interests and schedule, and decide the research track fits well enough that you go with it]",
+        "Option 0 mapping mismatch: JSON=[alignedacceptance] SRC=[evaluated acceptance (recommendation adopted after checking fit against own criteria]",
+        "Option 1 text mismatch: JSON=[i carefully consider the recommendation, but decline it if it doesn't fit my own objectives] SRC=[you think it over against what you know about your own interests and schedule, and decide the research track doesn't fit what you're looking for, even though you can see why the professor suggested it]",
+        "Option 1 mapping mismatch: JSON=[evaluatedrejection] SRC=[evaluated rejection (recommendation declined after checking fit against own criteria]",
+        "Option 2 text mismatch: JSON=[i research the track extensively before deciding whether to incorporate it into my plans] SRC=[before deciding either way, you sit in on a research-track class and talk to a couple of current students in it, to get a clearer sense of whether it would actually suit you]",
+        "Option 2 mapping mismatch: JSON=[deferredevaluation] SRC=[deferred evaluation via further investigation (seeks more direct information before judging fit]",
+        "Option 3 text mismatch: JSON=[i accept the recommendation, trusting the professor, and figure out how to adapt it to my interests later] SRC=[you realize the specific skill-building the professor described does appeal to you, but the workload structure doesn't fit your other commitments, so you look into whether you could combine elements of both tracks]",
+        "Option 3 mapping mismatch: JSON=[trustedadaptation] SRC=[partial-fit adaptation (accepts some elements, declines others, and adapts accordingly]"
+      ]
+    },
+    {
+      "questionId": "UNI-EI-04",
+      "sourceFile": "EI_01_04.md",
+      "fields": {
+        "questionText": "MISMATCH",
+        "category": "MATCH",
+        "difficulty": "NOT APPLICABLE",
+        "skill": "NOT APPLICABLE",
+        "explanation": "NOT APPLICABLE",
+        "distractorReasoning": "NOT APPLICABLE",
+        "cognitiveSkill": "NOT APPLICABLE",
+        "designRationale": "NOT APPLICABLE",
+        "correctAnswer": "NOT APPLICABLE",
+        "options": "MISMATCH",
+        "optionOrder": "MISMATCH",
+        "mappingRaw": "MISMATCH",
+        "construct": "MATCH"
+      },
+      "differences": [
+        "questionText mismatch: JSON=[you want to take a minor you are passionate about, but a parent or guardian strongly prefers you take a minor they consider more practical. how do you approach the disagreement] SRC=[you've decided you want to pursue a specific minor that fits your interests well. your parent would rather you use that time for a different minor they believe will be more practical for job prospects later. you've each explained your reasoning, and neither of you is fully convinced by the other's point so far. minor registration closes soon, and you need to decide how to move forward]",
+        "Option 0 text mismatch: JSON=[i engage in a back-and-forth discussion, trying to persuade them to fully support my choice] SRC=[you sit down with your parent again, walk through your reasoning point by point, and ask them to explain their specific concerns in more detail, without changing your plan yet]",
+        "Option 0 mapping mismatch: JSON=[persuasivedialogue] SRC=[reasoned dialogue without position change (engages directly with the other person's concerns while keeping the original preference in place]",
+        "Option 1 text mismatch: JSON=[i look for a middle ground, such as a double minor or a related but more practical subject] SRC=[you propose a middle path \u2014 for example, taking your preferred minor now and picking up a couple of practical elective courses on the side \u2014 so both concerns are addressed to some degree]",
+        "Option 1 mapping mismatch: JSON=[compromiseseeking] SRC=[blended compromise (constructs an arrangement incorporating both preferences]",
+        "Option 2 text mismatch: JSON=[i acknowledge their practical concerns respectfully, but finalize the decision independently without seeking their agreement] SRC=[after hearing your parent's reasoning again, you register for the minor you originally wanted, since their concerns don't change your own conclusion]",
+        "Option 2 mapping mismatch: JSON=[independentretention] SRC=[preference maintained after consideration (holds original preference after genuinely weighing the other person's reasoning]",
+        "Option 3 text mismatch: JSON=[i take the practical minor they suggest, planning to pursue my passion through extracurriculars] SRC=[you register for the minor your parent prefers for this year, deciding you can revisit your original interest through electives or a later change if it still matters to you then]",
+        "Option 3 mapping mismatch: JSON=[adaptivedeference] SRC=[provisional deference (adopts the other person's preference for now, while leaving room to revisit later]"
+      ]
+    }
+  ]
+}

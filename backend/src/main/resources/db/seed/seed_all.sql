@@ -1,0 +1,25 @@
+-- ============================================================
+-- EduPath AI — Seed Runner
+-- ============================================================
+-- File:     seed_all.sql
+-- Purpose:  Master seed file that sources all individual seeds
+--           in dependency order.
+--
+-- Usage:
+--   mysql -u root -p edupath_ai < src/main/resources/db/seed/seed_all.sql
+--
+-- Or run individual seeds:
+--   mysql -u root -p edupath_ai < src/main/resources/db/seed/R__seed_questions.sql
+--
+-- Execution Order:
+--   1. Questions (no FK dependencies)
+--   2. (Future: Students, QuizSessions, Answers, Recommendations)
+--
+-- Notes:
+--   - All seed files use INSERT IGNORE for safe re-runs.
+--   - Flyway does NOT auto-execute files in db/seed/.
+--     These are manual-run seeds, separate from migrations.
+-- ============================================================
+
+-- Step 1: Seed questions
+SOURCE R__seed_questions.sql;

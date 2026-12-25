@@ -1,0 +1,866 @@
+[
+  {
+    "questionId": "UNI-PER-01",
+    "optionIndex": 0,
+    "optionText": "You'd want to work through the equipment methodically yourself — checking each component in order, testing connections, trying fixes one at a time until something works.",
+    "sourceMappingRaw": "→ R 0.75, C 0.25",
+    "canonicalMappingRaw": "R: 0.75 | C: 0.25",
+    "riasecDimensions": [
+      "R",
+      "C"
+    ],
+    "weights": {
+      "R": 0.75,
+      "C": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 19
+  },
+  {
+    "questionId": "UNI-PER-01",
+    "optionIndex": 1,
+    "optionText": "You'd rather step back and think about what might be causing this pattern in the first place — considering a few different explanations before deciding which one seems most likely.",
+    "sourceMappingRaw": "→ I 0.75, A 0.25",
+    "canonicalMappingRaw": "I: 0.75 | A: 0.25",
+    "riasecDimensions": [
+      "I",
+      "A"
+    ],
+    "weights": {
+      "I": 0.75,
+      "A": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 20
+  },
+  {
+    "questionId": "UNI-PER-01",
+    "optionIndex": 2,
+    "optionText": "You'd want to talk to the people who use the equipment most often, to understand exactly when and how the problem tends to show up, before figuring out what's really going on.",
+    "sourceMappingRaw": "→ I 0.70, S 0.30",
+    "canonicalMappingRaw": "I: 0.70 | S: 0.30",
+    "riasecDimensions": [
+      "I",
+      "S"
+    ],
+    "weights": {
+      "I": 0.7,
+      "S": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 21
+  },
+  {
+    "questionId": "UNI-PER-01",
+    "optionIndex": 3,
+    "optionText": "You'd want to just dive in and start trying different fixes right away, getting whoever's around to help test things out quickly.",
+    "sourceMappingRaw": "→ R 0.70, E 0.30",
+    "canonicalMappingRaw": "R: 0.70 | E: 0.30",
+    "riasecDimensions": [
+      "R",
+      "E"
+    ],
+    "weights": {
+      "R": 0.7,
+      "E": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 22
+  },
+  {
+    "questionId": "UNI-PER-02",
+    "optionIndex": 0,
+    "optionText": "You'd want to set up one clear, consistent template that everyone follows exactly, so every piece looks and reads the same way no matter who makes it.",
+    "sourceMappingRaw": "→ C 0.75, E 0.25",
+    "canonicalMappingRaw": "C: 0.75 | E: 0.25",
+    "riasecDimensions": [
+      "C",
+      "E"
+    ],
+    "weights": {
+      "C": 0.75,
+      "E": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 39
+  },
+  {
+    "questionId": "UNI-PER-02",
+    "optionIndex": 1,
+    "optionText": "You'd rather experiment with a genuinely different look and voice for the material — trying out a few directions until one actually feels right, checking with a few people what resonates.",
+    "sourceMappingRaw": "→ A 0.75, S 0.25",
+    "canonicalMappingRaw": "A: 0.75 | S: 0.25",
+    "riasecDimensions": [
+      "A",
+      "S"
+    ],
+    "weights": {
+      "A": 0.75,
+      "S": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 40
+  },
+  {
+    "questionId": "UNI-PER-02",
+    "optionIndex": 2,
+    "optionText": "You'd want to make sure every version follows the same accurate format — consistent headers, correct information, uniform structure across every single piece.",
+    "sourceMappingRaw": "→ C 0.80, R 0.20",
+    "canonicalMappingRaw": "C: 0.80 | R: 0.20",
+    "riasecDimensions": [
+      "C",
+      "R"
+    ],
+    "weights": {
+      "C": 0.8,
+      "R": 0.2
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 41
+  },
+  {
+    "questionId": "UNI-PER-02",
+    "optionIndex": 3,
+    "optionText": "You'd rather treat it as an open question — maybe a completely different format altogether — exploring a few real alternatives instead of just tweaking what already exists.",
+    "sourceMappingRaw": "→ A 0.70, I 0.30",
+    "canonicalMappingRaw": "A: 0.70 | I: 0.30",
+    "riasecDimensions": [
+      "A",
+      "I"
+    ],
+    "weights": {
+      "A": 0.7,
+      "I": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 42
+  },
+  {
+    "questionId": "UNI-PER-03",
+    "optionIndex": 0,
+    "optionText": "You'd want to figure out exactly what's blocking progress right now, then line up the specific people, tools, or next steps needed to get things moving again.",
+    "sourceMappingRaw": "→ E 0.75, C 0.25",
+    "canonicalMappingRaw": "E: 0.75 | C: 0.25",
+    "riasecDimensions": [
+      "E",
+      "C"
+    ],
+    "weights": {
+      "E": 0.75,
+      "C": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 59
+  },
+  {
+    "questionId": "UNI-PER-03",
+    "optionIndex": 1,
+    "optionText": "You'd want to set up a simple way for the team to actually communicate and coordinate with each other — like a shared way to post updates or divide next steps — so working together doesn't depend on someone chasing people down individually.",
+    "sourceMappingRaw": "→ S 0.75, C 0.25",
+    "canonicalMappingRaw": "S: 0.75 | C: 0.25",
+    "riasecDimensions": [
+      "S",
+      "C"
+    ],
+    "weights": {
+      "S": 0.75,
+      "C": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 60
+  },
+  {
+    "questionId": "UNI-PER-03",
+    "optionIndex": 2,
+    "optionText": "You'd want to teach the teammates who are stuck exactly how to approach their part of the work, walking them through it step by step until they can handle it confidently on their own.",
+    "sourceMappingRaw": "→ S 0.75, I 0.25",
+    "canonicalMappingRaw": "S: 0.75 | I: 0.25",
+    "riasecDimensions": [
+      "S",
+      "I"
+    ],
+    "weights": {
+      "S": 0.75,
+      "I": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 61
+  },
+  {
+    "questionId": "UNI-PER-03",
+    "optionIndex": 3,
+    "optionText": "You'd rather get in front of the team and rally everyone around why this project actually matters, getting people re-energized to push forward together.",
+    "sourceMappingRaw": "→ E 0.70, A 0.30",
+    "canonicalMappingRaw": "E: 0.70 | A: 0.30",
+    "riasecDimensions": [
+      "E",
+      "A"
+    ],
+    "weights": {
+      "E": 0.7,
+      "A": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 62
+  },
+  {
+    "questionId": "UNI-PER-04",
+    "optionIndex": 0,
+    "optionText": "You'd want to physically check the room during a session when it happens — vents, wiring, nearby equipment — to narrow down where it's actually coming from.",
+    "sourceMappingRaw": "→ I 0.70, R 0.30",
+    "canonicalMappingRaw": "I: 0.70 | R: 0.30",
+    "riasecDimensions": [
+      "I",
+      "R"
+    ],
+    "weights": {
+      "I": 0.7,
+      "R": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 81
+  },
+  {
+    "questionId": "UNI-PER-04",
+    "optionIndex": 1,
+    "optionText": "You're more drawn to turning this into something fun — a short video or a creative write-up exploring the mystery, getting other students curious about it too.",
+    "sourceMappingRaw": "→ A 0.75, S 0.25",
+    "canonicalMappingRaw": "A: 0.75 | S: 0.25",
+    "riasecDimensions": [
+      "A",
+      "S"
+    ],
+    "weights": {
+      "A": 0.75,
+      "S": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 82
+  },
+  {
+    "questionId": "UNI-PER-04",
+    "optionIndex": 2,
+    "optionText": "You'd want to log exactly when it's been reported — which days, times, class sizes, weather — building a careful record before drawing any conclusions.",
+    "sourceMappingRaw": "→ I 0.70, C 0.30",
+    "canonicalMappingRaw": "I: 0.70 | C: 0.30",
+    "riasecDimensions": [
+      "I",
+      "C"
+    ],
+    "weights": {
+      "I": 0.7,
+      "C": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 83
+  },
+  {
+    "questionId": "UNI-PER-04",
+    "optionIndex": 3,
+    "optionText": "You're drawn to imagining a few wildly different, entertaining explanations for what's causing it, and pitching the best one as a mini campus legend worth spreading.",
+    "sourceMappingRaw": "→ A 0.75, E 0.25",
+    "canonicalMappingRaw": "A: 0.75 | E: 0.25",
+    "riasecDimensions": [
+      "A",
+      "E"
+    ],
+    "weights": {
+      "A": 0.75,
+      "E": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_01_04 (2).md",
+    "sourceLine": 84
+  },
+  {
+    "questionId": "UNI-PER-05",
+    "optionIndex": 0,
+    "optionText": "You'd want to set up a clear sign-up and tool-checkout system, so everyone knows what's available and when, and nothing goes missing without record.",
+    "sourceMappingRaw": "→ C 0.75, E 0.25",
+    "canonicalMappingRaw": "C: 0.75 | E: 0.25",
+    "riasecDimensions": [
+      "C",
+      "E"
+    ],
+    "weights": {
+      "C": 0.75,
+      "E": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 19
+  },
+  {
+    "questionId": "UNI-PER-05",
+    "optionIndex": 1,
+    "optionText": "You'd want to physically reorganize the tools and materials yourself — testing different layouts until things are easy to find and grab mid-session.",
+    "sourceMappingRaw": "→ R 0.75, I 0.25",
+    "canonicalMappingRaw": "R: 0.75 | I: 0.25",
+    "riasecDimensions": [
+      "R",
+      "I"
+    ],
+    "weights": {
+      "R": 0.75,
+      "I": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 20
+  },
+  {
+    "questionId": "UNI-PER-05",
+    "optionIndex": 2,
+    "optionText": "You'd want to actually run a session using a different approach yourself — trying it out hands-on to see whether it genuinely runs more smoothly before suggesting it to everyone else.",
+    "sourceMappingRaw": "→ R 0.70, E 0.30",
+    "canonicalMappingRaw": "R: 0.70 | E: 0.30",
+    "riasecDimensions": [
+      "R",
+      "E"
+    ],
+    "weights": {
+      "R": 0.7,
+      "E": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 21
+  },
+  {
+    "questionId": "UNI-PER-05",
+    "optionIndex": 3,
+    "optionText": "You'd want to write up a clear step-by-step process that everyone follows in the same order, so results stay consistent no matter who's running the session.",
+    "sourceMappingRaw": "→ C 0.75, S 0.25",
+    "canonicalMappingRaw": "C: 0.75 | S: 0.25",
+    "riasecDimensions": [
+      "C",
+      "S"
+    ],
+    "weights": {
+      "C": 0.75,
+      "S": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 22
+  },
+  {
+    "questionId": "UNI-PER-06",
+    "optionIndex": 0,
+    "optionText": "You'd want to sit down and re-explain the concept yourself, trying different examples and analogies until it actually clicks for people.",
+    "sourceMappingRaw": "→ S 0.75, A 0.25",
+    "canonicalMappingRaw": "S: 0.75 | A: 0.25",
+    "riasecDimensions": [
+      "S",
+      "A"
+    ],
+    "weights": {
+      "S": 0.75,
+      "A": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 39
+  },
+  {
+    "questionId": "UNI-PER-06",
+    "optionIndex": 1,
+    "optionText": "You'd want to look through the kinds of mistakes students keep making on this topic, to pinpoint exactly which part of it is causing the confusion.",
+    "sourceMappingRaw": "→ I 0.75, C 0.25",
+    "canonicalMappingRaw": "I: 0.75 | C: 0.25",
+    "riasecDimensions": [
+      "I",
+      "C"
+    ],
+    "weights": {
+      "I": 0.75,
+      "C": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 40
+  },
+  {
+    "questionId": "UNI-PER-06",
+    "optionIndex": 2,
+    "optionText": "You'd want to set up a structure where students explain the topic to each other in small groups, since talking it through with peers often works better than another lecture.",
+    "sourceMappingRaw": "→ S 0.70, E 0.30",
+    "canonicalMappingRaw": "S: 0.70 | E: 0.30",
+    "riasecDimensions": [
+      "S",
+      "E"
+    ],
+    "weights": {
+      "S": 0.7,
+      "E": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 41
+  },
+  {
+    "questionId": "UNI-PER-06",
+    "optionIndex": 3,
+    "optionText": "You'd rather dig into why this particular topic tends to be hard in general — comparing how different sources or courses explain it — to understand what's genuinely tricky about it.",
+    "sourceMappingRaw": "→ I 0.70, A 0.30",
+    "canonicalMappingRaw": "I: 0.70 | A: 0.30",
+    "riasecDimensions": [
+      "I",
+      "A"
+    ],
+    "weights": {
+      "I": 0.7,
+      "A": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 42
+  },
+  {
+    "questionId": "UNI-PER-07",
+    "optionIndex": 0,
+    "optionText": "You'd want to shape the overall idea and story behind it — what it's really about, what makes it feel different from anything else on campus.",
+    "sourceMappingRaw": "→ A 0.75, I 0.25",
+    "canonicalMappingRaw": "A: 0.75 | I: 0.25",
+    "riasecDimensions": [
+      "A",
+      "I"
+    ],
+    "weights": {
+      "A": 0.75,
+      "I": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 59
+  },
+  {
+    "questionId": "UNI-PER-07",
+    "optionIndex": 1,
+    "optionText": "You'd want to get out there and recruit people to actually be part of it — building a team and getting others genuinely excited to help make it happen.",
+    "sourceMappingRaw": "→ E 0.75, S 0.25",
+    "canonicalMappingRaw": "E: 0.75 | S: 0.25",
+    "riasecDimensions": [
+      "E",
+      "S"
+    ],
+    "weights": {
+      "E": 0.75,
+      "S": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 60
+  },
+  {
+    "questionId": "UNI-PER-07",
+    "optionIndex": 2,
+    "optionText": "You'd rather focus on lining up what's actually needed to make it happen — funding, permissions, partnerships, the practical pieces that let the idea move forward.",
+    "sourceMappingRaw": "→ E 0.70, C 0.30",
+    "canonicalMappingRaw": "E: 0.70 | C: 0.30",
+    "riasecDimensions": [
+      "E",
+      "C"
+    ],
+    "weights": {
+      "E": 0.7,
+      "C": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 61
+  },
+  {
+    "questionId": "UNI-PER-07",
+    "optionIndex": 3,
+    "optionText": "You'd rather focus on what it actually feels like to experience it firsthand — designing the specific moments, format, or interactions people will have with it.",
+    "sourceMappingRaw": "→ A 0.70, S 0.30",
+    "canonicalMappingRaw": "A: 0.70 | S: 0.30",
+    "riasecDimensions": [
+      "A",
+      "S"
+    ],
+    "weights": {
+      "A": 0.7,
+      "S": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 62
+  },
+  {
+    "questionId": "UNI-PER-08",
+    "optionIndex": 0,
+    "optionText": "You'd want to design a clear, simple format for how information should be entered from now on, so this kind of mismatch stops happening going forward.",
+    "sourceMappingRaw": "→ C 0.75, A 0.25",
+    "canonicalMappingRaw": "C: 0.75 | A: 0.25",
+    "riasecDimensions": [
+      "C",
+      "A"
+    ],
+    "weights": {
+      "C": 0.75,
+      "A": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 79
+  },
+  {
+    "questionId": "UNI-PER-08",
+    "optionIndex": 1,
+    "optionText": "You'd want to go through the records and map out exactly where the inconsistencies cluster — certain years, certain categories, certain types of entries — before deciding what to do about it.",
+    "sourceMappingRaw": "→ I 0.75, E 0.25",
+    "canonicalMappingRaw": "I: 0.75 | E: 0.25",
+    "riasecDimensions": [
+      "I",
+      "E"
+    ],
+    "weights": {
+      "I": 0.75,
+      "E": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 80
+  },
+  {
+    "questionId": "UNI-PER-08",
+    "optionIndex": 2,
+    "optionText": "You'd rather go through the records methodically, organizing everything into a clear, consistent structure and verifying every entry against its original source until the whole set is reliably accurate.",
+    "sourceMappingRaw": "→ C 0.75, R 0.25",
+    "canonicalMappingRaw": "C: 0.75 | R: 0.25",
+    "riasecDimensions": [
+      "C",
+      "R"
+    ],
+    "weights": {
+      "C": 0.75,
+      "R": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 81
+  },
+  {
+    "questionId": "UNI-PER-08",
+    "optionIndex": 3,
+    "optionText": "You'd rather trace back how this actually started — what changed in the process, or where the handoff between people broke down — to understand the real root cause.",
+    "sourceMappingRaw": "→ I 0.70, S 0.30",
+    "canonicalMappingRaw": "I: 0.70 | S: 0.30",
+    "riasecDimensions": [
+      "I",
+      "S"
+    ],
+    "weights": {
+      "I": 0.7,
+      "S": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_05_08 (1).md",
+    "sourceLine": 82
+  },
+  {
+    "questionId": "UNI-PER-09",
+    "optionIndex": 0,
+    "optionText": "You'd want to step back and rework the plan — figuring out what can be cut, reordered, or fast-tracked, and getting everyone aligned on the new timeline.",
+    "sourceMappingRaw": "→ E 0.75, C 0.25",
+    "canonicalMappingRaw": "E: 0.75 | C: 0.25",
+    "riasecDimensions": [
+      "E",
+      "C"
+    ],
+    "weights": {
+      "E": 0.75,
+      "C": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 19
+  },
+  {
+    "questionId": "UNI-PER-09",
+    "optionIndex": 1,
+    "optionText": "You'd want to get hands-on with the specific part that's stuck, testing different fixes yourself until it actually works.",
+    "sourceMappingRaw": "→ R 0.75, I 0.25",
+    "canonicalMappingRaw": "R: 0.75 | I: 0.25",
+    "riasecDimensions": [
+      "R",
+      "I"
+    ],
+    "weights": {
+      "R": 0.75,
+      "I": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 20
+  },
+  {
+    "questionId": "UNI-PER-09",
+    "optionIndex": 2,
+    "optionText": "You'd rather just start building the remaining pieces yourself, working through them one at a time until the physical work is caught up.",
+    "sourceMappingRaw": "→ R 0.70, C 0.30",
+    "canonicalMappingRaw": "R: 0.70 | C: 0.30",
+    "riasecDimensions": [
+      "R",
+      "C"
+    ],
+    "weights": {
+      "R": 0.7,
+      "C": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 21
+  },
+  {
+    "questionId": "UNI-PER-09",
+    "optionIndex": 3,
+    "optionText": "You'd want to bring in more people or reassign who's doing what, so there's simply more hands moving the project forward.",
+    "sourceMappingRaw": "→ E 0.75, S 0.25",
+    "canonicalMappingRaw": "E: 0.75 | S: 0.25",
+    "riasecDimensions": [
+      "E",
+      "S"
+    ],
+    "weights": {
+      "E": 0.75,
+      "S": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 22
+  },
+  {
+    "questionId": "UNI-PER-10",
+    "optionIndex": 0,
+    "optionText": "You'd want to rethink the whole concept of the event — what it's actually about and why someone would want to be there in the first place.",
+    "sourceMappingRaw": "→ A 0.75, I 0.25",
+    "canonicalMappingRaw": "A: 0.75 | I: 0.25",
+    "riasecDimensions": [
+      "A",
+      "I"
+    ],
+    "weights": {
+      "A": 0.75,
+      "I": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 39
+  },
+  {
+    "questionId": "UNI-PER-10",
+    "optionIndex": 1,
+    "optionText": "You'd want to talk directly with students who don't usually come, to understand specifically what's kept them away, and adjust what the event actually offers based on that.",
+    "sourceMappingRaw": "→ S 0.75, I 0.25",
+    "canonicalMappingRaw": "S: 0.75 | I: 0.25",
+    "riasecDimensions": [
+      "S",
+      "I"
+    ],
+    "weights": {
+      "S": 0.75,
+      "I": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 40
+  },
+  {
+    "questionId": "UNI-PER-10",
+    "optionIndex": 2,
+    "optionText": "You'd rather redesign the actual experience of being there — the space, the flow, the small details that shape how it feels to walk through it.",
+    "sourceMappingRaw": "→ A 0.70, R 0.30",
+    "canonicalMappingRaw": "A: 0.70 | R: 0.30",
+    "riasecDimensions": [
+      "A",
+      "R"
+    ],
+    "weights": {
+      "A": 0.7,
+      "R": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 41
+  },
+  {
+    "questionId": "UNI-PER-10",
+    "optionIndex": 3,
+    "optionText": "You'd rather reach out personally to specific clubs or student groups, building a relationship with them so they feel genuinely invited and involved, not just informed.",
+    "sourceMappingRaw": "→ S 0.70, E 0.30",
+    "canonicalMappingRaw": "S: 0.70 | E: 0.30",
+    "riasecDimensions": [
+      "S",
+      "E"
+    ],
+    "weights": {
+      "S": 0.7,
+      "E": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 42
+  },
+  {
+    "questionId": "UNI-PER-11",
+    "optionIndex": 0,
+    "optionText": "You'd want to gather more specific evidence about the finding first — testing it further, checking whether it holds up before drawing any real conclusions.",
+    "sourceMappingRaw": "→ I 0.75, C 0.25",
+    "canonicalMappingRaw": "I: 0.75 | C: 0.25",
+    "riasecDimensions": [
+      "I",
+      "C"
+    ],
+    "weights": {
+      "I": 0.75,
+      "C": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 59
+  },
+  {
+    "questionId": "UNI-PER-11",
+    "optionIndex": 1,
+    "optionText": "You'd want to put together a clear proposal for what should happen next, and pitch it to whoever would need to approve or support pursuing it.",
+    "sourceMappingRaw": "→ E 0.75, A 0.25",
+    "canonicalMappingRaw": "E: 0.75 | A: 0.25",
+    "riasecDimensions": [
+      "E",
+      "A"
+    ],
+    "weights": {
+      "E": 0.75,
+      "A": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 60
+  },
+  {
+    "questionId": "UNI-PER-11",
+    "optionIndex": 2,
+    "optionText": "You'd rather explore what else this finding might connect to or explain, asking bigger questions about what it could actually mean beyond this one project.",
+    "sourceMappingRaw": "→ I 0.70, A 0.30",
+    "canonicalMappingRaw": "I: 0.70 | A: 0.30",
+    "riasecDimensions": [
+      "I",
+      "A"
+    ],
+    "weights": {
+      "I": 0.7,
+      "A": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 61
+  },
+  {
+    "questionId": "UNI-PER-11",
+    "optionIndex": 3,
+    "optionText": "You'd rather just start moving on it directly — pulling the team together to actually pursue it now, rather than waiting on approval first.",
+    "sourceMappingRaw": "→ E 0.75, S 0.25",
+    "canonicalMappingRaw": "E: 0.75 | S: 0.25",
+    "riasecDimensions": [
+      "E",
+      "S"
+    ],
+    "weights": {
+      "E": 0.75,
+      "S": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 62
+  },
+  {
+    "questionId": "UNI-PER-12",
+    "optionIndex": 0,
+    "optionText": "You'd want to personally follow up with students whose requests seem to have fallen through the cracks, making sure each one actually gets resolved.",
+    "sourceMappingRaw": "→ S 0.75, E 0.25",
+    "canonicalMappingRaw": "S: 0.75 | E: 0.25",
+    "riasecDimensions": [
+      "S",
+      "E"
+    ],
+    "weights": {
+      "S": 0.75,
+      "E": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 79
+  },
+  {
+    "questionId": "UNI-PER-12",
+    "optionIndex": 1,
+    "optionText": "You'd want to set up a single, clear way for all requests to come in, so nothing gets lost between email, social media, and in-person asks.",
+    "sourceMappingRaw": "→ C 0.75, R 0.25",
+    "canonicalMappingRaw": "C: 0.75 | R: 0.25",
+    "riasecDimensions": [
+      "C",
+      "R"
+    ],
+    "weights": {
+      "C": 0.75,
+      "R": 0.25
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 80
+  },
+  {
+    "questionId": "UNI-PER-12",
+    "optionIndex": 2,
+    "optionText": "You'd rather build a simple way to track every request's status, so it's always clear what's been handled and what's still waiting.",
+    "sourceMappingRaw": "→ C 0.70, I 0.30",
+    "canonicalMappingRaw": "C: 0.70 | I: 0.30",
+    "riasecDimensions": [
+      "C",
+      "I"
+    ],
+    "weights": {
+      "C": 0.7,
+      "I": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 81
+  },
+  {
+    "questionId": "UNI-PER-12",
+    "optionIndex": 3,
+    "optionText": "You'd rather work directly with the people handling requests, helping them get better at actually listening to and addressing what each student specifically needs.",
+    "sourceMappingRaw": "→ S 0.70, A 0.30",
+    "canonicalMappingRaw": "S: 0.70 | A: 0.30",
+    "riasecDimensions": [
+      "S",
+      "A"
+    ],
+    "weights": {
+      "S": 0.7,
+      "A": 0.3
+    },
+    "weightSum": 1.0,
+    "sourceFile": "PER_09_12.md",
+    "sourceLine": 82
+  }
+]
