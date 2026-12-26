@@ -497,12 +497,12 @@ export const Dashboard = () => {
             <CardHeader title="Student Profile" />
             <CardContent className="space-y-5">
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-500">
+                <div className="w-12 h-12 shrink-0 bg-slate-100 rounded-full flex items-center justify-center text-slate-500">
                   <User className="w-6 h-6" />
                 </div>
-                <div>
-                  <p className="font-bold text-slate-900">{student?.fullName}</p>
-                  <p className="text-sm text-slate-500">{student?.email}</p>
+                <div className="min-w-0 flex-1">
+                  <p className="font-bold text-slate-900 break-words">{student?.fullName}</p>
+                  <p className="text-sm text-slate-500 break-all">{student?.email}</p>
                 </div>
               </div>
 

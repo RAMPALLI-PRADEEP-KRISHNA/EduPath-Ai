@@ -9,11 +9,13 @@ import com.edupath.ai.entity.QuizSession;
 import com.edupath.ai.entity.Recommendation;
 import com.edupath.ai.entity.Student;
 import com.edupath.ai.repository.AnswerRepository;
+import com.edupath.ai.repository.FeatureSnapshotRepository;
 import com.edupath.ai.repository.QuizSessionRepository;
 import com.edupath.ai.repository.RecommendationRepository;
 import com.edupath.ai.repository.StudentRepository;
 import com.edupath.ai.security.SecurityUtils;
 import com.edupath.ai.service.DashboardService;
+import com.edupath.ai.service.scoring.V2SessionMetricsHelper;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -31,6 +33,7 @@ public class DashboardServiceImpl implements DashboardService {
     private final QuizSessionRepository quizSessionRepository;
     private final RecommendationRepository recommendationRepository;
     private final AnswerRepository answerRepository;
+    private final FeatureSnapshotRepository featureSnapshotRepository;
 
     @Override
     @Transactional(readOnly = true)
@@ -63,6 +66,9 @@ public class DashboardServiceImpl implements DashboardService {
             QuizSession scoredSession = scoredOpt.get();
             long answeredCount = answerRepository.countByQuizSession(scoredSession);
             latestSessionResponse = EntityMapper.toQuizSessionResponse(scoredSession, answeredCount);
+            final QuizSessionResponse enrichedRef = latestSessionResponse;
+            featureSnapshotRepository.findByQuizSession(scoredSession)
+                    .ifPresent(snap -> V2SessionMetricsHelper.enrichFromSnapshotIfNeeded(enrichedRef, snap));
 
             List<Recommendation> recommendations = recommendationRepository.findByQuizSessionOrderByRankOrderAsc(scoredSession);
             if (!recommendations.isEmpty()) {

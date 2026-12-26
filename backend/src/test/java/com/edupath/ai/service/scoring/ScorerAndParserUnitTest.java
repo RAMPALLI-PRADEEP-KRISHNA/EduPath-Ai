@@ -141,4 +141,33 @@ class ScorerAndParserUnitTest {
         assertEquals(new BigDecimal("100.00"), context.getStudyProfiles().get("Structured"));
         assertEquals(new BigDecimal("100.00"), context.getSituationalProfiles().get("Analytical Decision-Making"));
     }
+
+    @Test
+    void careerClarity_derivesNonZeroScoreAnd4DMetricsFromV2Snapshot() {
+        com.edupath.ai.dto.quiz.QuizSessionResponse resp = com.edupath.ai.dto.quiz.QuizSessionResponse.builder()
+                .id(16L)
+                .status(QuizSessionStatus.SCORED)
+                .aptitudeScore(new BigDecimal("16.67"))
+                .interestScore(BigDecimal.ZERO)
+                .personalityScore(BigDecimal.ZERO)
+                .academicScore(BigDecimal.ZERO)
+                .careerClarity(null)
+                .build();
+
+        FeatureSnapshot snapshot = FeatureSnapshot.builder()
+                .interestProfileJson("{\"Practical, Skilled & Applied Work\":80.0,\"Business & Entrepreneurship\":20.0,\"Data & Analytics\":60.0}")
+                .riasecProfileJson("{\"R\":75.0,\"A\":55.0,\"I\":40.0,\"S\":20.0,\"E\":0.0,\"C\":30.0}")
+                .studyProfileJson("{\"Structured\":80.0,\"Theory\":60.0,\"Planned\":70.0,\"Deep Exploration\":50.0}")
+                .mentalReadinessJson("{\"cognitiveStamina\":\"MODERATE_CLARITY_NARROWED\",\"decisionCommitment\":\"DEFERRED_COMMITMENT\"}")
+                .build();
+
+        V2SessionMetricsHelper.enrichFromSnapshotIfNeeded(resp, snapshot);
+
+        assertNotNull(resp.getCareerClarityScore());
+        assertNotNull(resp.getCareerClarity());
+        assertTrue(resp.getCareerClarityScore() > 0 && resp.getCareerClarityScore() <= 100);
+        assertTrue(resp.getInterestScore().compareTo(BigDecimal.ZERO) > 0);
+        assertTrue(resp.getPersonalityScore().compareTo(BigDecimal.ZERO) > 0);
+        assertTrue(resp.getAcademicScore().compareTo(BigDecimal.ZERO) > 0);
+    }
 }

@@ -200,8 +200,13 @@ export const Results = () => {
               <Activity className="w-8 h-8" />
             </div>
             <p className="text-sm font-bold text-slate-400 uppercase tracking-wider">Career Clarity Score</p>
-            <p className="text-5xl font-black text-slate-900 mt-2">{session.careerClarity || 0}</p>
+            <p className="text-5xl font-black text-slate-900 mt-2">
+              {session.careerClarityScore ?? (session.careerClarity === 'HIGH' ? 85 : session.careerClarity === 'MEDIUM' ? 60 : session.careerClarity === 'LOW' ? 35 : 0)}
+            </p>
             <p className="text-sm text-slate-500 mt-2">Out of 100</p>
+            <p className="text-xs text-slate-400 mt-2 max-w-[220px]" title="Derived deterministically from Mental Readiness signals and RIASEC/Interest profile differentiation.">
+              Based on readiness &amp; profile differentiation
+            </p>
           </CardContent>
         </Card>
       </div>
@@ -257,9 +262,18 @@ export const Results = () => {
 
       {/* TOP CAREER RECOMMENDATIONS */}
       <div>
-        <div className="mb-8 border-b border-slate-200 pb-4">
-          <h2 className="text-3xl font-bold text-slate-900">Your Recommended Career Paths</h2>
-          <p className="text-slate-500 mt-2 text-lg">Calculated via our rules-engine, balancing your genuine interest, proven aptitude, and learning style.</p>
+        <div className="mb-8 border-b border-slate-200 pb-4 flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <Badge variant="warning" className="mb-2">Legacy RIASEC-Only Preview</Badge>
+            <h2 className="text-3xl font-bold text-slate-900">Your Recommended Career Paths</h2>
+            <p className="text-slate-500 mt-2 text-lg">Generated from your primary &amp; secondary RIASEC codes only. For full 5-dimension CourseFit rankings, view the V2 Engine report.</p>
+          </div>
+          <Button
+            className="shrink-0 bg-blue-600 hover:bg-blue-700 text-white"
+            onClick={() => navigate('/v2-results', { state: { sessionId: stateSessionId || session.id } })}
+          >
+            View Full 5-Dimension V2 Recommendations <ArrowRight className="w-4 h-4 ml-2" />
+          </Button>
         </div>
         
         {careerRecs.length === 0 ? (

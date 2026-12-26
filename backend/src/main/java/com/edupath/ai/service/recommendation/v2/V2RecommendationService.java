@@ -2,7 +2,10 @@ package com.edupath.ai.service.recommendation.v2;
 
 import com.edupath.ai.entity.FeatureSnapshot;
 import com.edupath.ai.entity.QuizSession;
+import com.edupath.ai.entity.QuizSessionStatus;
+import com.edupath.ai.entity.course.CourseProfileStatus;
 import com.edupath.ai.repository.FeatureSnapshotRepository;
+import com.edupath.ai.repository.course.CourseProfileRepository;
 import com.edupath.ai.service.recommendation.v2.model.CourseRecommendationExplanation;
 import com.edupath.ai.service.recommendation.v2.model.V2RecommendationResponse;
 import lombok.RequiredArgsConstructor;
@@ -19,6 +22,7 @@ import java.util.List;
 public class V2RecommendationService {
 
     private final FeatureSnapshotRepository snapshotRepository;
+    private final CourseProfileRepository courseProfileRepository;
     private final V2RecommendationOrchestrator orchestrator;
     private final V2RecommendationPersistenceService persistenceService;
 
@@ -39,7 +43,7 @@ public class V2RecommendationService {
         }
     }
 
-    @Transactional(readOnly = true)
+    @Transactional
     public V2RecommendationResponse inspectRecommendations(QuizSession session) {
         Long sessionId = session.getId();
         log.info("[SessionId: {}] Starting V2 Recommendation inspection.", sessionId);
@@ -49,10 +53,21 @@ public class V2RecommendationService {
 
         List<CourseRecommendationExplanation> explanations = persistenceService.loadRecommendations(sessionId);
 
+        if (explanations.isEmpty()
+                && session.getStatus() == QuizSessionStatus.SCORED
+                && !courseProfileRepository.findByStatus(CourseProfileStatus.ACTIVE).isEmpty()) {
+            log.info("[SessionId: {}] No persisted V2 recommendations found for SCORED session; generating on-demand.", sessionId);
+            List<CourseRecommendationExplanation> generated = orchestrator.generateRecommendations(session);
+            if (!generated.isEmpty()) {
+                persistenceService.persistRecommendations(session, snapshot.getAssessmentVersion(), snapshot.getScoringVersion(), generated);
+                explanations = persistenceService.loadRecommendations(sessionId);
+            }
+        }
+
         if (explanations.isEmpty()) {
             log.warn("[SessionId: {}] V2 Recommendation engine found 0 recommendations.", sessionId);
         } else {
-            log.info("[SessionId: {}] Successfully generated {} V2 recommendations.", sessionId, explanations.size());
+            log.info("[SessionId: {}] Successfully retrieved {} V2 recommendations.", sessionId, explanations.size());
         }
 
         return V2RecommendationResponse.builder()

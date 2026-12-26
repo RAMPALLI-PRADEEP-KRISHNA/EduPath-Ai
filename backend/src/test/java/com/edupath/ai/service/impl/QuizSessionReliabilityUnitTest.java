@@ -6,6 +6,7 @@ import com.edupath.ai.entity.QuizSessionStatus;
 import com.edupath.ai.entity.Student;
 import com.edupath.ai.event.QuizSubmittedEvent;
 import com.edupath.ai.repository.AnswerRepository;
+import com.edupath.ai.repository.FeatureSnapshotRepository;
 import com.edupath.ai.repository.QuizSessionRepository;
 import com.edupath.ai.repository.StudentRepository;
 import com.edupath.ai.service.AdaptiveQuizService;
@@ -44,6 +45,7 @@ class QuizSessionReliabilityUnitTest {
         QuizSessionRepository sessionRepo = mock(QuizSessionRepository.class);
         StudentRepository studentRepo = mock(StudentRepository.class);
         AnswerRepository answerRepo = mock(AnswerRepository.class);
+        FeatureSnapshotRepository snapshotRepo = mock(FeatureSnapshotRepository.class);
         AdaptiveQuizService adaptiveService = mock(AdaptiveQuizService.class);
         ScoringEngineService scoringService = mock(ScoringEngineService.class);
         RuleBasedRecommendationEngine recEngine = mock(RuleBasedRecommendationEngine.class);
@@ -65,7 +67,7 @@ class QuizSessionReliabilityUnitTest {
         when(answerRepo.countByQuizSession(activeSession)).thenReturn(63L);
 
         QuizSessionServiceImpl service = new QuizSessionServiceImpl(
-                sessionRepo, studentRepo, answerRepo, adaptiveService, scoringService, recEngine, publisher
+                sessionRepo, studentRepo, answerRepo, snapshotRepo, adaptiveService, scoringService, recEngine, publisher
         );
 
         QuizSessionResponse resp = service.submitSession(100L);
@@ -102,7 +104,7 @@ class QuizSessionReliabilityUnitTest {
         ));
 
         QuizSessionServiceImpl service = new QuizSessionServiceImpl(
-                sessionRepo, studentRepo, answerRepo,
+                sessionRepo, studentRepo, answerRepo, mock(FeatureSnapshotRepository.class),
                 mock(AdaptiveQuizService.class), mock(ScoringEngineService.class),
                 mock(RuleBasedRecommendationEngine.class), mock(ApplicationEventPublisher.class)
         );

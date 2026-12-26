@@ -39,6 +39,7 @@ public class QuizSessionResponse {
     private Boolean roteLearningFlag;
     private Boolean inconsistentFlag;
     private com.edupath.ai.entity.CareerClarity careerClarity;
+    private Integer careerClarityScore;
     private com.edupath.ai.entity.ParentPressureClassification parentPressureClassification;
     private Long answeredCount;
 }

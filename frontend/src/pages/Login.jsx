@@ -28,7 +28,13 @@ export const Login = () => {
       await login(email, password);
       navigate('/dashboard');
     } catch (err) {
-      setError(err.response?.data?.message || 'Failed to log in. Please check your credentials.');
+      const data = err.response?.data;
+      const details = Array.isArray(data?.details) ? data.details : [];
+      if (details.length > 0) {
+        setError(details.map((d) => d.message).filter(Boolean).join(' ') || data?.message || 'Validation failed.');
+      } else {
+        setError(data?.message || 'Failed to log in. Please check your credentials.');
+      }
     } finally {
       setIsLoading(false);
     }

@@ -64,7 +64,17 @@ export const Profile = () => {
     setSuccess(null);
     try {
       const data = await studentService.updateProfile(formData);
-      setProfile(data);
+      setFormData({
+        fullName: data.fullName || '',
+        dateOfBirth: data.dateOfBirth || '',
+        gender: data.gender || 'PREFER_NOT_TO_SAY',
+        currentClass: data.currentClass || 10,
+        board: data.board || '',
+        state: data.state || '',
+        city: data.city || '',
+        schoolName: data.schoolName || '',
+        interests: data.interests || ''
+      });
       setSuccess('Profile updated successfully!');
     } catch (err) {
       setError(err.response?.data?.message || 'Failed to update profile.');

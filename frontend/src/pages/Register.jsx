@@ -14,34 +14,59 @@ export const Register = () => {
     confirmPassword: ''
   });
   const [error, setError] = useState('');
+  const [fieldErrors, setFieldErrors] = useState({});
   const [success, setSuccess] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const { register } = useAuth();
   const navigate = useNavigate();
 
   const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.id]: e.target.value });
+    const { id, value } = e.target;
+    setFormData((prev) => ({ ...prev, [id]: value }));
+    if (fieldErrors[id]) {
+      setFieldErrors((prev) => ({ ...prev, [id]: '' }));
+    }
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
-    
-    if (!formData.fullName || !formData.email || !formData.password || !formData.confirmPassword) {
-      setError('Please fill in all fields.');
+    const nextErrors = {};
+
+    if (!formData.fullName.trim()) {
+      nextErrors.fullName = 'Full name is required.';
+    } else if (formData.fullName.trim().length > 150) {
+      nextErrors.fullName = 'Full name must not exceed 150 characters.';
+    }
+
+    if (!formData.email.trim()) {
+      nextErrors.email = 'Email is required.';
+    }
+
+    if (!formData.password) {
+      nextErrors.password = 'Password is required.';
+    } else if (formData.password.length < 8 || formData.password.length > 100) {
+      nextErrors.password = 'Password must be between 8 and 100 characters.';
+    }
+
+    if (!formData.confirmPassword) {
+      nextErrors.confirmPassword = 'Please confirm your password.';
+    } else if (formData.password !== formData.confirmPassword) {
+      nextErrors.confirmPassword = 'Passwords do not match.';
+    }
+
+    if (Object.keys(nextErrors).length > 0) {
+      setFieldErrors(nextErrors);
+      setError(Object.values(nextErrors)[0]);
       return;
     }
 
-    if (formData.password !== formData.confirmPassword) {
-      setError('Passwords do not match.');
-      return;
-    }
-
+    setFieldErrors({});
     setIsLoading(true);
     try {
       await register({
-        fullName: formData.fullName,
-        email: formData.email,
+        fullName: formData.fullName.trim(),
+        email: formData.email.trim(),
         password: formData.password,
         currentClass: 10,
         board: "CBSE",
@@ -50,7 +75,20 @@ export const Register = () => {
       setSuccess(true);
       setTimeout(() => navigate('/login'), 2000);
     } catch (err) {
-      setError(err.response?.data?.message || 'Failed to register account.');
+      const data = err.response?.data;
+      const details = Array.isArray(data?.details) ? data.details : [];
+      if (details.length > 0) {
+        const mapped = {};
+        for (const d of details) {
+          if (d?.field && d?.message && !mapped[d.field]) {
+            mapped[d.field] = d.message;
+          }
+        }
+        setFieldErrors(mapped);
+        setError(details.map((d) => d.message).filter(Boolean).join(' ') || data?.message || 'Validation failed.');
+      } else {
+        setError(data?.message || 'Failed to register account.');
+      }
     } finally {
       setIsLoading(false);
     }
@@ -89,6 +127,7 @@ export const Register = () => {
           value={formData.fullName}
           onChange={handleChange}
           placeholder="John Doe"
+          error={fieldErrors.fullName}
         />
 
         <Input
@@ -98,15 +137,22 @@ export const Register = () => {
           value={formData.email}
           onChange={handleChange}
           placeholder="student@example.com"
+          error={fieldErrors.email}
         />
         
-        <Input
-          id="password"
-          type="password"
-          label="Password"
-          value={formData.password}
-          onChange={handleChange}
-        />
+        <div>
+          <Input
+            id="password"
+            type="password"
+            label="Password"
+            value={formData.password}
+            onChange={handleChange}
+            error={fieldErrors.password}
+          />
+          <p className="mt-1 text-xs text-slate-500">
+            Must be at least 8 characters (up to 100 characters).
+          </p>
+        </div>
 
         <Input
           id="confirmPassword"
@@ -114,6 +160,7 @@ export const Register = () => {
           label="Confirm Password"
           value={formData.confirmPassword}
           onChange={handleChange}
+          error={fieldErrors.confirmPassword}
         />
         
         <Button

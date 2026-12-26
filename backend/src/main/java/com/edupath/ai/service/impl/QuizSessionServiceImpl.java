@@ -8,10 +8,12 @@ import com.edupath.ai.entity.Student;
 import com.edupath.ai.event.QuizSubmittedEvent;
 import com.edupath.ai.exception.ResourceNotFoundException;
 import com.edupath.ai.repository.AnswerRepository;
+import com.edupath.ai.repository.FeatureSnapshotRepository;
 import com.edupath.ai.repository.QuizSessionRepository;
 import com.edupath.ai.repository.StudentRepository;
 import com.edupath.ai.security.SecurityUtils;
 import com.edupath.ai.service.QuizSessionService;
+import com.edupath.ai.service.scoring.V2SessionMetricsHelper;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.ApplicationEventPublisher;
@@ -31,6 +33,7 @@ public class QuizSessionServiceImpl implements QuizSessionService {
     private final QuizSessionRepository quizSessionRepository;
     private final StudentRepository studentRepository;
     private final AnswerRepository answerRepository;
+    private final FeatureSnapshotRepository featureSnapshotRepository;
     private final com.edupath.ai.service.AdaptiveQuizService adaptiveQuizService;
     private final com.edupath.ai.service.scoring.ScoringEngineService scoringEngineService;
     private final com.edupath.ai.service.recommendation.RuleBasedRecommendationEngine ruleBasedRecommendationEngine;
@@ -73,8 +76,11 @@ public class QuizSessionServiceImpl implements QuizSessionService {
                                 new ResourceNotFoundException("Quiz session not found"));
 
         long answeredCount = answerRepository.countByQuizSession(session);
+        QuizSessionResponse response = EntityMapper.toQuizSessionResponse(session, answeredCount);
+        featureSnapshotRepository.findByQuizSession(session)
+                .ifPresent(snap -> V2SessionMetricsHelper.enrichFromSnapshotIfNeeded(response, snap));
 
-        return EntityMapper.toQuizSessionResponse(session, answeredCount);
+        return response;
     }
 
     @Override

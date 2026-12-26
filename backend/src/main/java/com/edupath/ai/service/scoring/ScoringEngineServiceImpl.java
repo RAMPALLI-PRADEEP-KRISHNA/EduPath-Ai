@@ -100,6 +100,15 @@ public class ScoringEngineServiceImpl implements ScoringEngineService {
             }
 
             snapshot.setRoteLearnerFlag(context.isRoteLearnerFlag());
+            V2SessionMetricsHelper.applyToEntities(
+                    session,
+                    snapshot,
+                    context.getInterestDomains(),
+                    context.getRiasecProfiles(),
+                    context.getStudyProfiles(),
+                    context.getMentalReadiness()
+            );
+            quizSessionRepository.save(session);
             featureSnapshotRepository.save(snapshot);
             log.info("Modular scoring complete and FeatureSnapshot saved for session: {}", session.getId());
         } catch (JsonProcessingException e) {
