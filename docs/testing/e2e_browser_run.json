@@ -1,0 +1,48 @@
+{
+  "email": "e2e_student_1798172909533@edupath.local",
+  "sessionId": 14,
+  "totalQuestionsFromApi": 63,
+  "answeredInLoop": 63,
+  "adminBlockedUrl": "http://localhost:5173/dashboard",
+  "prevNextVerified": true,
+  "reloadResumeVerified": true,
+  "v2PersistedAfterRefresh": true,
+  "dashboardHasHistoryAfterRelogin": true,
+  "responsiveChecks": [
+    {
+      "viewport": "desktop",
+      "scrollWidth": 1366,
+      "innerWidth": 1366,
+      "hasHorizontalOverflow": false
+    },
+    {
+      "viewport": "tablet",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "hasHorizontalOverflow": false
+    },
+    {
+      "viewport": "mobile",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "hasHorizontalOverflow": false
+    }
+  ],
+  "capturedCategories": [
+    "Aptitude & Reasoning",
+    "Personality (RIASEC)",
+    "Study Preferences",
+    "Career Interests",
+    "Situational Judgment",
+    "Mental Readiness",
+    "External Influence"
+  ],
+  "consoleErrors": [
+    {
+      "url": "http://localhost:5173/login",
+      "text": "Failed to load resource: the server responded with a status of 401 ()"
+    }
+  ],
+  "pageErrors": [],
+  "apiFailures": []
+}

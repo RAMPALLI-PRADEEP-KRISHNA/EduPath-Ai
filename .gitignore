@@ -15,5 +15,6 @@ backups/
 docs/archive_reference/*.pdf
 *.pdf
 *.log
+*.webm
 .DS_Store
 Thumbs.db
